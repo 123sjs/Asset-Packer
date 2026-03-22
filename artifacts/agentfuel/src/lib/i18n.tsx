@@ -8,11 +8,15 @@ export const translations = {
     nav_market: "Market",
     nav_dashboard: "Dashboard",
     nav_playground: "Playground",
+    nav_product: "Product",
+    nav_developers: "Developers",
+    nav_docs: "Docs",
+    nav_launch: "Launch App",
     connect_wallet: "Connect Wallet",
     connecting: "Connecting...",
     disconnect: "Disconnect",
 
-    // Home
+    // Home (legacy keys — kept for safety)
     home_badge: "BSC Testnet Live",
     home_hero_title: "The Native Commerce Layer for",
     home_hero_highlight: "AI Agents",
@@ -32,6 +36,47 @@ export const translations = {
     home_feature_playground_title: "Developer Playground",
     home_feature_playground_desc:
       "Test agent connections, simulate payments, and verify cryptographic receipts instantly.",
+
+    // Home v2 — new sections
+    home2_hero_title: "Payment & Reputation Layer for AI Agents on BSC",
+    home2_hero_sub:
+      "Let any Agent, API or MCP service accept pay-per-call fees, FUEL staking and verifiable receipts.",
+    home2_tag_bsc: "BSC Testnet",
+    home2_tag_ppc: "Pay-per-call",
+    home2_tag_staking: "FUEL Staking",
+    home2_tag_receipts: "Verifiable Receipts",
+    home2_panel_req: "① Request",
+    home2_panel_pay: "② Payment",
+    home2_panel_receipt: "③ Receipt",
+    home2_panel_receipt_ok: "Receipt verified on-chain",
+    home2_panel_receipt_sub: "Immutable · Auditable",
+    home2_how_title: "How AgentFuel Works",
+    home2_step1_title: "Register Service",
+    home2_step1_desc: "Publish your API endpoint to the on-chain service registry.",
+    home2_step2_title: "Stake FUEL",
+    home2_step2_desc: "Deposit FUEL tokens as collateral to signal reliability to callers.",
+    home2_step3_title: "Earn Per Call",
+    home2_step3_desc: "Callers pay per request. Receipts are stored on-chain and auditable.",
+    home2_why_title: "Why AgentFuel",
+    home2_why1_title: "BSC-native Settlement",
+    home2_why1_desc:
+      "Payments settle directly on Binance Smart Chain. No bridges, no middleware.",
+    home2_why2_title: "Tokenized Trust Layer",
+    home2_why2_desc:
+      "Providers stake FUEL as collateral. Stake is slashable on failed service-level agreements.",
+    home2_why3_title: "Verifiable Execution Receipts",
+    home2_why3_desc:
+      "Every call generates a cryptographic receipt stored on-chain and auditable by any party.",
+    home2_cta_title:
+      "Launch your agent service with payment, staking and trust built in.",
+    home2_cta_launch: "Launch App",
+    home2_cta_dashboard: "View Dashboard",
+    footer_desc: "Payment and reputation infrastructure for AI agents on BSC.",
+    footer_docs: "Docs",
+    footer_github: "GitHub",
+    footer_contracts: "Testnet Contracts",
+    footer_coming_soon: "coming soon",
+    footer_copy: "AgentFuel. Built on BSC.",
 
     // Market
     market_title: "Service Market",
@@ -115,15 +160,18 @@ export const translations = {
     nav_market: "服务市场",
     nav_dashboard: "仪表盘",
     nav_playground: "测试台",
+    nav_product: "产品",
+    nav_developers: "开发者",
+    nav_docs: "文档",
+    nav_launch: "立即使用",
     connect_wallet: "连接钱包",
     connecting: "连接中...",
     disconnect: "断开连接",
 
-    // Home
+    // Home (legacy keys — kept for safety)
     home_badge: "BSC 测试网上线",
     home_hero_title: "面向",
     home_hero_highlight: "AI Agent",
-    home_hero_title2: "的原生商业层",
     home_hero_desc:
       "AgentFuel 在币安智能链上实现 AI Agent 与用户之间即时、免信任的按次付费微交易。",
     home_explore: "探索市场",
@@ -140,6 +188,47 @@ export const translations = {
     home_feature_playground_title: "开发者测试台",
     home_feature_playground_desc:
       "测试 Agent 连接、模拟支付并即时验证加密收据。",
+
+    // Home v2 — new sections
+    home2_hero_title: "BSC 上 AI Agent 的支付与信誉执行层",
+    home2_hero_sub:
+      "让任何 Agent / API / MCP 服务接入按次收费、FUEL 质押与可验证收据。",
+    home2_tag_bsc: "BSC 测试网",
+    home2_tag_ppc: "按次付费",
+    home2_tag_staking: "FUEL 质押",
+    home2_tag_receipts: "可验证收据",
+    home2_panel_req: "① 请求",
+    home2_panel_pay: "② 支付",
+    home2_panel_receipt: "③ 收据",
+    home2_panel_receipt_ok: "收据已在链上验证",
+    home2_panel_receipt_sub: "不可篡改 · 可审计",
+    home2_how_title: "AgentFuel 如何运作",
+    home2_step1_title: "注册服务",
+    home2_step1_desc: "将 API 端点发布到链上服务注册表。",
+    home2_step2_title: "质押 FUEL",
+    home2_step2_desc: "存入 FUEL 代币作为抵押，向调用方证明可信度。",
+    home2_step3_title: "按次收益",
+    home2_step3_desc: "调用方按次付费，收据链上存储，任何方可审计。",
+    home2_why_title: "为什么选择 AgentFuel",
+    home2_why1_title: "BSC 原生结算",
+    home2_why1_desc:
+      "支付直接在币安智能链上结算，无需跨链桥接，无中间件。",
+    home2_why2_title: "代币化信任层",
+    home2_why2_desc:
+      "服务商质押 FUEL 作为抵押，违反 SLA 时抵押金可被扣减。",
+    home2_why3_title: "可验证执行收据",
+    home2_why3_desc:
+      "每次调用生成链上加密收据，任何一方均可随时审计。",
+    home2_cta_title:
+      "内置支付、质押与信任机制，立即上线你的 Agent 服务。",
+    home2_cta_launch: "立即上线",
+    home2_cta_dashboard: "查看仪表盘",
+    footer_desc: "BSC 上 AI Agent 的支付与信誉基础设施。",
+    footer_docs: "文档",
+    footer_github: "GitHub",
+    footer_contracts: "测试网合约",
+    footer_coming_soon: "即将上线",
+    footer_copy: "AgentFuel，构建于 BSC。",
 
     // Market
     market_title: "服务市场",
